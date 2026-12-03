@@ -1,6 +1,6 @@
 # Hi there, I'm Mosa Ngobeni 👋 
 
-### Junior Software Engineer | Data Scientist | SharePoint Developer
+### Senior Software Engineer | Data Scientist | SharePoint Developer
 Based in Johannesburg, Gauteng 📍
 
 ---
