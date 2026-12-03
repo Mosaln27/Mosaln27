@@ -8,7 +8,7 @@ Based in Alberton, Gauteng
 ### 💻 About Me
 I am a highly motivated junior developer with a solid foundation in software engineering, data science, and cloud development. I specialize in building custom software solutions, modern workflow automation platforms, and robust data-driven business intelligence applications—especially utilizing the Microsoft ecosystem.
 
-- 🔭 Currently working as an **Associate Software Developer & Junior Data Scientist** at Global Computing & Telecoms.
+- 🔭 Currently working as an **Associate Software Developer & Data Scientist** at Global Computing & Telecoms.
 - 🎓 Pursuing my **BSc in Computing** at the University of South Africa (UNISA) (2026 - Present).
 - ⚙️ Deeply passionate about C#/.NET, database optimization, SharePoint intranet architectures, and cloud deployments.
 
